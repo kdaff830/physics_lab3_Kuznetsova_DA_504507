@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/daria/Desktop/ИТМО/physics/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/Physics.dir/engine.cpp.o -c /Users/daria/Desktop/ИТМО/physics/engine.cpp",
+  "file": "/Users/daria/Desktop/ИТМО/physics/engine.cpp",
+  "output": "CMakeFiles/Physics.dir/engine.cpp.o"
+},
+{
+  "directory": "/Users/daria/Desktop/ИТМО/physics/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/Physics.dir/ccd.cpp.o -c /Users/daria/Desktop/ИТМО/physics/ccd.cpp",
+  "file": "/Users/daria/Desktop/ИТМО/physics/ccd.cpp",
+  "output": "CMakeFiles/Physics.dir/ccd.cpp.o"
+},
+{
+  "directory": "/Users/daria/Desktop/ИТМО/physics/build",
+  "command": "/usr/bin/c++  -isystem /opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/Physics.dir/multiRate.cpp.o -c /Users/daria/Desktop/ИТМО/physics/multiRate.cpp",
+  "file": "/Users/daria/Desktop/ИТМО/physics/multiRate.cpp",
+  "output": "CMakeFiles/Physics.dir/multiRate.cpp.o"
+}
+]
